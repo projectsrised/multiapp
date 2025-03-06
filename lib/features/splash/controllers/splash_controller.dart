@@ -113,28 +113,28 @@ class SplashController extends GetxController implements GetxService {
   void _handleConfigResponse(Response response, bool handleMaintenanceMode, bool fromMainFunction, bool fromDemoReset, {required NotificationBodyModel? notificationBody, required DeepLinkBody? linkBody}) {
     if (response.statusCode == 200) {
       try {
-        print("selam aleykum ${response.body is String}");
+   
 
         _configModel = splashServiceInterface.prepareConfigData(response);
 
-        print("selam aleykum $_configModel");
+ 
       } catch (e) {
         print("selam aleykum $e");
         print("Response body: ${response.body}");
         print("Response type: ${response.body.runtimeType}");
       }
       if (_configModel != null) {
-        print("selam aleykum 2");
+    
         if (!GetPlatform.isWeb) {
           bool isMaintenanceMode = _configModel!.maintenanceMode!;
           bool isInMaintenance = MaintenanceHelper.isMaintenanceEnable();
 
           if (isInMaintenance && handleMaintenanceMode) {
-            print("selam aleykum3");
+        
             Get.offNamed(RouteHelper.getUpdateRoute(false));
-            print("selam aleykum3");
+          
           } else if (handleMaintenanceMode && ((Get.currentRoute.contains(RouteHelper.update) && !isMaintenanceMode) || !isInMaintenance)) {
-            print("selam aleykum4");
+        
             Get.offNamed(RouteHelper.getInitialRoute());
           }
         }

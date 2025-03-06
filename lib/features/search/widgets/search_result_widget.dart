@@ -57,12 +57,12 @@ class SearchResultWidgetState extends State<SearchResultWidget> with TickerProvi
       setState(() {
         shows = true;
       });
-      print("objectssss naber 252");
+    
       Get.find<search.SearchController>().setRestaurant2(true);
-      print("objectssss naber 254132r");
+  
       await Get.find<search.SearchController>().searchData12(widget.searchText, 1);
 
-      print("objectssss naber 25afsda");
+      
       var a = Get.find<search.SearchController>().searchRestList2!.length;
 
       setState(() {
@@ -71,7 +71,7 @@ class SearchResultWidgetState extends State<SearchResultWidget> with TickerProvi
       });
 
      
-      print("objectssss naber $a");
+
     } catch (e) {
       print("objectsss $e");
     }

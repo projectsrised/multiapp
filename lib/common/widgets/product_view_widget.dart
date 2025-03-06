@@ -53,7 +53,7 @@ class ProductViewWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    bool height = false;
+   
     int indexzz = 0;
     bool isNull = true;
     List<bool> boolList = List.generate(10, (index) => false);
@@ -121,7 +121,7 @@ class ProductViewWidget extends StatelessWidget {
                       String b = "";
 
                       if (catlist != null) {
-                        print("selam aleyküm ${products![index]!.categoryId}");
+              
 
                         a = index == 0 || products!.sublist(0, index).every((p) => p!.categoryId != products![index]!.categoryId);
 
