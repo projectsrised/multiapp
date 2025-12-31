@@ -1,0 +1,2 @@
+/Users/recepgunes/kadirbey/Restoran App v10/android/app/.cxx/RelWithDebInfo/6s4k1w4a/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/recepgunes/kadirbey/Restoran App v10/android/app/.cxx/RelWithDebInfo/6s4k1w4a/armeabi-v7a/CMakeFiles/rebuild_cache.dir

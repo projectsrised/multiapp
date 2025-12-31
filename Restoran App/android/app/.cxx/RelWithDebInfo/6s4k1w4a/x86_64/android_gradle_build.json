@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "/Users/recepgunes/development/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/recepgunes/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/recepgunes/kadirbey/Restoran App v10/android/app/.cxx/RelWithDebInfo/6s4k1w4a/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/recepgunes/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/recepgunes/kadirbey/Restoran App v10/android/app/.cxx/RelWithDebInfo/6s4k1w4a/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {},
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/recepgunes/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/recepgunes/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": []
+}

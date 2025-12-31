@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>tr</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleDisplayName</key>
+	<string>Restoran Yemek Butonu</string>
+	<key>CFBundleName</key>
+	<string>Restoran Yemek Butonu</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>FirebaseAppDelegateProxyEnabled</key>
+	<false/>
+	<key>LSApplicationCategoryType</key>
+	<string></string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Bu uygulama, restoran sipariş fişlerini yazdırabilmek için Bluetooth bağlantısını kullanarak yazıcılara bağlanmaktadır.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Bu uygulama, restoranların kayıt işlemi sırasında konumlarını anlık olarak görüntüleyebilmeleri ve doğru adres bilgilerini girebilmeleri için konumunuza erişmektedir.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Bu uygulama, restoran sipariş fişlerini yazdırabilmek için Bluetooth bağlantısını kullanarak yazıcılara bağlanmaktadır.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Bu uygulama, kullanıcıların profil fotoğrafı yükleyebilmeleri için kameraya erişim gerektirir.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Bu uygulama, restoran sipariş faturalarını, raporları ve diğer iş belgelerini güvenli bir şekilde saklamak ve erişmek için Belgeler klasörüne erişmektedir.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Bu uygulama, restoranların kayıt işlemi sırasında konumlarını anlık olarak görüntüleyebilmeleri ve fatura çıktılarında doğru iş yeri konumunu belirleyebilmeleri için konumunuza erişmektedir.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>Bu uygulama, restoranların kayıt işlemi sırasında konumlarını anlık olarak görüntüleyebilmeleri ve fatura çıktılarında doğru iş yeri konumunu belirleyebilmeleri için konumunuza erişmektedir.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Bu uygulama, kullanıcıların sesli mesaj veya ses kaydı yükleyebilmeleri için mikrofona erişim gerektirir.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Bu uygulama, kullanıcıların profil fotoğrafı yükleyebilmeleri için galeriye erişim gerektirir.</string>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIStatusBarHidden</key>
+	<true/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+</dict>
+</plist>
